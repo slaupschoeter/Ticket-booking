@@ -39,6 +39,7 @@ var amqp = require('amqplib/callback_api');
 
 const queuePaymentRequest = 'paymentRequest';
 const queuePaymentResponse = 'paymentResponse';
+const rabbitmqUrl = process.env.RABBITMQ_URL || 'amqp://localhost';
 
 amqp.connect('amqp://localhost', function(error0, connection) {
   if (error0) {
