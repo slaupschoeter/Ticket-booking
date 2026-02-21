@@ -41,7 +41,7 @@ const queuePaymentRequest = 'paymentRequest';
 const queuePaymentResponse = 'paymentResponse';
 const rabbitmqUrl = process.env.RABBITMQ_URL || 'amqp://localhost';
 
-amqp.connect('amqp://localhost', function(error0, connection) {
+amqp.connect(rabbitmqUrl, function(error0, connection) {
   if (error0) {
     throw error0;
   }
